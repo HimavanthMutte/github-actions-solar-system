@@ -89,7 +89,7 @@ jobs:
           with:
             push: true
             context: . 
-            tags: ghcr.io/${{ github.repository_owner }}/solar-system:${{ github.sha }}
+            tags: ghcr.io/himavanthmutte/solar-system:${{ github.sha }}
 
       
 
