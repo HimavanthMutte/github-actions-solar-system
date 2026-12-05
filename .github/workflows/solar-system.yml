@@ -27,7 +27,7 @@ jobs:
           uses: actions/cache@v6
           id: cache-npm-dependencies
           with:
-            key:  ${{ runner.os }}-node-modules-${{ hashFiles('package-lock.jason') }}
+            key:  ${{ runner.os }}-node-modules-${{ hashFiles('package-lock.json') }}
             path: ~/.npm
             
         - name: Install Dependencies
